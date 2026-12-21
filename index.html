@@ -224,4 +224,80 @@ body{display:block;min-height:100vh;background:#080e17;color:var(--ink);padding-
 })();
 </script>
 
+<style>
+/* HOME + 3D TRINITY TOWER */
+.home-screen{min-height:calc(100vh - 140px);padding:24px 18px 110px;display:flex;flex-direction:column;gap:18px}
+.home-title{font:500 clamp(32px,8vw,48px)/.95 Georgia,serif;letter-spacing:1px;color:#f3eee4;text-shadow:0 3px 20px #000}
+.home-title em{color:#d9b16c}
+.home-sub{font-size:10px;letter-spacing:2px;color:#c3a16d}
+.tower-stage{height:clamp(300px,47vh,480px);position:relative;overflow:hidden;border:1px solid rgba(220,180,112,.24);border-radius:16px;background:radial-gradient(ellipse at 50% 62%,#8a7254 0,#35404a 24%,#172331 58%,#090f19 100%);perspective:900px;isolation:isolate}
+.tower-stage:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#07101c55,transparent 55%,#090e15aa),repeating-linear-gradient(90deg,transparent 0 42px,#ffffff08 43px 44px);z-index:0}
+.tower-sun{position:absolute;width:150px;height:150px;border-radius:50%;background:#e2b879;filter:blur(38px);opacity:.28;left:calc(50% - 75px);top:26%}
+.tower-ground{position:absolute;bottom:-12%;left:-20%;width:140%;height:42%;background:linear-gradient(170deg,#71614b,#272b2c 60%,#111820);transform:rotateX(58deg);border-top:1px solid #b59a6b55}
+.tower-model{position:absolute;inset:4% 0 8%;display:grid;place-items:center;transform-style:preserve-3d;animation:towerOrbit 16s ease-in-out infinite alternate}
+.tower-model svg{height:100%;width:min(90%,430px);overflow:visible;filter:drop-shadow(0 15px 20px #0009)}
+.tower-label{position:absolute;bottom:13px;left:14px;right:14px;display:flex;justify-content:space-between;font-size:8px;letter-spacing:1.4px;color:#d9c6a5}
+@keyframes towerOrbit{0%{transform:rotateY(-13deg) rotateX(1deg) scale(.96)}50%{transform:rotateY(0deg) rotateX(0deg) scale(1)}100%{transform:rotateY(13deg) rotateX(-1deg) scale(.96)}}
+.home-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.home-action{min-height:62px;padding:12px;border:1px solid rgba(151,177,208,.2);border-radius:11px;background:linear-gradient(145deg,#172536,#0d1724);color:#eaf0f8;text-align:left;display:flex;align-items:center;gap:11px}
+.home-action.primary{grid-column:1/-1;min-height:70px;background:linear-gradient(105deg,#d9b16c,#f0d39a);color:#17202b;border:0}
+.home-action .ico{font-size:20px;color:#d9b16c;width:24px;text-align:center}.home-action.primary .ico{color:#17202b}
+.home-action b{display:block;font-size:10px;letter-spacing:1px}.home-action small{display:block;font-size:8px;opacity:.7;margin-top:4px}
+.extra-screen{padding:26px 18px 110px;min-height:75vh}.extra-screen h2{font:26px Georgia,serif;margin:8px 0 14px}.extra-screen p{font-size:12px;color:#aab7c8;line-height:1.7}.setting-row{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);font-size:11px}.setting-row input{accent-color:#d9b16c}.setup-screen{padding:20px 16px 110px}.setup-map{height:330px;position:relative;border:1px solid #b89a6a55;border-radius:13px;overflow:hidden;background:linear-gradient(160deg,#7a705d,#45463e 55%,#222c2d);background-image:linear-gradient(0deg,#0002 1px,transparent 1px),linear-gradient(90deg,#0002 1px,transparent 1px),radial-gradient(ellipse at 50% 50%,#a28b66,#4b4d43 72%);background-size:28px 28px,28px 28px,auto}
+.setup-map:after{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 48%,#c9b18a22 49%,transparent 51%);pointer-events:none}
+.map-tower{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);font-size:22px;color:#f2d69f;text-shadow:0 2px 6px #000}
+.map-pin{position:absolute;border:1px solid #f3d9a5;background:#182536dd;color:#fff;border-radius:8px;padding:8px 10px;font-size:9px;z-index:2}
+.map-pin.active{background:#d9b16c;color:#17202b}.map-pin.p1{left:10%;top:17%}.map-pin.p2{right:9%;top:20%}.map-pin.p3{left:13%;bottom:16%}.map-pin.p4{right:10%;bottom:14%}
+.setup-note{font-size:9px;color:#8fa0b4;line-height:1.5;margin:12px 0}
+.cinematic{position:fixed;inset:0;z-index:60;background:#080e17;display:none;place-items:center;overflow:hidden}
+.cinematic.show{display:grid}.cinematic .tower-stage{width:100%;height:100%;border:0;border-radius:0}.cinematic .tower-model{animation:cinemaOrbit 5.8s cubic-bezier(.2,.7,.15,1) forwards}
+@keyframes cinemaOrbit{0%{transform:rotateY(-35deg) scale(.75) translateY(3%)}45%{transform:rotateY(35deg) scale(1.05) translateY(0)}70%{transform:rotateY(0) scale(1.25) translateY(-10%)}100%{transform:rotateY(0) scale(4) translateY(-32%);opacity:0}}
+@media(max-width:370px){.home-actions{gap:7px}.home-action{padding:10px}.tower-stage{height:300px}}
+</style>
+<section class="home-screen" id="homeScreen">
+ <div><div class="home-sub">NOUVEAU-MEXIQUE · 16 JUILLET 1945</div><h1 class="home-title">NUCLEAR<br><em>TYCOON</em></h1></div>
+ <div class="tower-stage"><div class="tower-sun"></div><div class="tower-model">
+ <svg viewBox="0 0 420 520" role="img" aria-label="Tour métallique de Trinity, structure en treillis">
+ <defs><linearGradient id="steel" x1="0" x2="1"><stop stop-color="#65727d"/><stop offset=".45" stop-color="#d0c5ae"/><stop offset="1" stop-color="#596571"/></linearGradient><linearGradient id="deck" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#d9c39b"/><stop offset="1" stop-color="#59616a"/></linearGradient></defs>
+ <g fill="none" stroke="url(#steel)" stroke-width="4" stroke-linejoin="round">
+ <path d="M130 468 L177 78 L243 78 L290 468 M130 468 L290 468 M177 78 L243 78"/>
+ <path d="M130 468 L243 78 M290 468 L177 78 M210 468 L210 78" opacity=".8"/>
+ <path d="M135 425 L285 425 M140 380 L280 380 M145 335 L275 335 M150 290 L270 290 M155 245 L265 245 M160 200 L260 200 M165 155 L255 155 M170 110 L250 110"/>
+ <path d="M135 425 L280 380 L145 335 L275 290 L155 245 L265 200 L165 155 L255 110 L177 78"/>
+ <path d="M285 425 L140 380 L275 335 L150 290 L265 245 L160 200 L255 155 L170 110 L243 78"/>
+ <path d="M177 78 L177 52 L243 52 L243 78 M169 52 L251 52 M174 45 L246 45"/>
+ </g>
+ <g fill="none" stroke="#d7c6a6" stroke-width="2" opacity=".8"><path d="M177 78 L110 490 M243 78 L310 490 M130 468 L70 500 M290 468 L350 500"/><path d="M170 52 L170 35 L250 35 L250 52"/></g>
+ <g fill="url(#deck)" stroke="#d8c6a5" stroke-width="2"><path d="M160 90 L260 90 L270 78 L150 78 Z"/><path d="M177 52 L243 52 L252 45 L168 45 Z"/></g>
+ <g fill="#e1c28a"><circle cx="210" cy="33" r="5"/><path d="M205 28 L215 28 L210 8 Z"/></g>
+ <g fill="#0d1722" opacity=".55"><ellipse cx="210" cy="485" rx="120" ry="15"/></g>
+ </svg></div><div class="tower-label"><span>TRINITY SITE · TOUR D'ESSAI</span><span>1945</span></div></div>
+ <div class="home-actions">
+  <button class="home-action primary" id="homeStart"><span class="ico">▶</span><span><b>DÉMARRER LE TEST</b><small>Nouvelle mission historique</small></span></button>
+  <button class="home-action" id="homeGarage"><span class="ico">⚙</span><span><b>GARAGE</b><small>Atelier et matériel</small></span></button>
+  <button class="home-action" id="homePeople"><span class="ico">♟</span><span><b>PERSONNAGES</b><small>Les figures du projet</small></span></button>
+  <button class="home-action" id="homePlace"><span class="ico">⌖</span><span><b>LE LIEU</b><small>Découvrir Trinity</small></span></button>
+  <button class="home-action" id="homeSettings"><span class="ico">☷</span><span><b>RÉGLAGES</b><small>Son et luminosité</small></span></button>
+ </div>
+ <p class="disclaimer">RECONSTITUTION HISTORIQUE · EXPÉRIENCE INTERACTIVE</p>
+</section>
+<section class="extra-screen" id="peopleScreen" hidden><div class="eyebrow">PERSONNAGES · 1945</div><h2>Les personnes de Trinity</h2><p>Découvre les scientifiques, ingénieurs, militaires et équipes qui ont participé au projet Manhattan et à l'organisation du site. Les fiches historiques détaillées seront ajoutées dans les archives.</p><button class="back-link" data-home>← RETOUR À L'ACCUEIL</button></section>
+<section class="extra-screen" id="placeScreen" hidden><div class="eyebrow">NOUVEAU-MEXIQUE</div><h2>Trinity Site</h2><p>Le site historique se trouve dans le désert de Jornada del Muerto, au Nouveau-Mexique. Cette section présentera son histoire, son environnement désertique et les vestiges du site.</p><button class="back-link" data-home>← RETOUR À L'ACCUEIL</button></section>
+<section class="extra-screen" id="settingsScreen" hidden><div class="eyebrow">CONFIGURATION</div><h2>Réglages</h2><div class="setting-row">Musique d'ambiance <input id="musicToggle" type="checkbox" checked></div><div class="setting-row">Volume musique <input id="musicVolume" type="range" min="0" max="100" value="35"></div><div class="setting-row">Luminosité <input id="brightness" type="range" min="65" max="125" value="100"></div><div class="setting-row">Effets sonores <input id="sfxToggle" type="checkbox" checked></div><button class="back-link" data-home>← RETOUR À L'ACCUEIL</button></section>
+<section class="setup-screen" id="setupScreen" hidden><div class="eyebrow">MISSION 01 · PRÉPARATION</div><h2 style="font:25px Georgia,serif;margin:8px 0 12px">Choisir le point d'observation</h2><p style="font-size:10px;color:#9eafc3;line-height:1.6;margin-bottom:12px">Sélectionne un emplacement de caméra pour découvrir la reconstitution sous un angle différent.</p><div class="setup-map"><div class="map-tower">✦<small style="display:block;font-size:7px">TOUR</small></div><button class="map-pin p1 active" data-cam="Nord">CAMÉRA NORD</button><button class="map-pin p2" data-cam="Est">CAMÉRA EST</button><button class="map-pin p3" data-cam="Sud">CAMÉRA SUD</button><button class="map-pin p4" data-cam="Ouest">CAMÉRA OUEST</button></div><p class="setup-note" id="cameraNote">Caméra Nord sélectionnée. Le choix modifie uniquement le cadrage de la scène.</p><button class="launch" id="beginSequence">DÉMARRER LA SÉQUENCE ↗</button><button class="back-link" id="setupBack">← RETOUR AU GARAGE</button></section>
+<div class="cinematic" id="cinematic"><div class="tower-stage"><div class="tower-sun"></div><div class="tower-model"><svg viewBox="0 0 420 520" aria-hidden="true"><use href="#tower-copy"/></svg></div><div class="tower-label"><span>TRINITY SITE</span><span>RECONSTITUTION 3D</span></div></div></div>
+<script>
+(()=>{const $=id=>document.getElementById(id),home=$('homeScreen'),garage=$('intro'),setup=$('setupScreen'),people=$('peopleScreen'),place=$('placeScreen'),settings=$('settingsScreen'),cinema=$('cinematic'),shell=$('gameShell');let audio=null,playingMusic=false,cam='Nord';
+function show(which){[home,garage,setup,people,place,settings,$('playScreen')].forEach(x=>{x.hidden=x!==which});shell.classList.toggle('playing',which===$('playScreen'));$('navGarage').classList.toggle('active',which===garage);$('navMission').classList.toggle('active',which===$('playScreen'));if(which===garage)garage.scrollIntoView({block:'start'});}
+function startMusic(){if(playingMusic||!$('musicToggle').checked)return;try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;audio=new AC();const master=audio.createGain();master.gain.value=(+$('musicVolume').value/100)*.035;master.connect(audio.destination);const notes=[196,246.94,293.66,392,293.66,246.94,220,261.63,329.63,440,329.63,261.63];let t=audio.currentTime+.05;notes.forEach((f,i)=>{const o=audio.createOscillator(),g=audio.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,t+i*.34);g.gain.linearRampToValueAtTime(.8,t+i*.34+.025);g.gain.exponentialRampToValueAtTime(.001,t+i*.34+.29);o.connect(g);g.connect(master);o.start(t+i*.34);o.stop(t+i*.34+.3)});playingMusic=true;setTimeout(()=>{playingMusic=false;if(!$('homeScreen').hidden&&$('musicToggle').checked)startMusic()},4300)}catch(e){}}
+$('homeStart').onclick=()=>{show(garage);startMusic()};$('homeGarage').onclick=()=>{show(garage);startMusic()};$('homePeople').onclick=()=>show(people);$('homePlace').onclick=()=>show(place);$('homeSettings').onclick=()=>show(settings);
+document.querySelectorAll('[data-home]').forEach(b=>b.onclick=()=>show(home));
+$('launch').textContent='VALIDER LE POSTE D’OBSERVATION  ↗';$('launch').onclick=()=>show(setup);
+$('beginSequence').onclick=()=>{show($('playScreen'));cinema.classList.add('show');setTimeout(()=>{cinema.classList.remove('show');$('statusText').textContent='EN COURS';const bp=$('bp');if(bp&&bp.textContent!=='Pause')bp.click()},5900)};
+$('setupBack').onclick=()=>show(garage);document.querySelectorAll('[data-cam]').forEach(b=>b.onclick=()=>{cam=b.dataset.cam;document.querySelectorAll('[data-cam]').forEach(x=>x.classList.toggle('active',x===b));$('cameraNote').textContent='Caméra '+cam+' sélectionnée. Le choix modifie uniquement le cadrage de la scène.'});
+$('backToGarage').onclick=()=>show(garage);$('navGarage').onclick=()=>show(garage);$('navMission').onclick=()=>show(setup);$('navArchive').onclick=()=>show(place);
+$('brightness').oninput=e=>document.body.style.filter='brightness('+e.target.value/100+')';$('musicVolume').oninput=e=>{if(audio)audio.destination.channelCount=2};$('musicToggle').onchange=()=>{if(!$('musicToggle').checked&&audio){audio.close();audio=null;playingMusic=false}else startMusic()};
+show(home);
+})();
+</script>
 </body></html>
