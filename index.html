@@ -257,21 +257,51 @@ body{display:block;min-height:100vh;background:#080e17;color:var(--ink);padding-
 <section class="home-screen" id="homeScreen">
  <div><div class="home-sub">NOUVEAU-MEXIQUE · 16 JUILLET 1945</div><h1 class="home-title">NUCLEAR<br><em>TYCOON</em></h1></div>
  <div class="tower-stage"><div class="tower-sun"></div><div class="tower-model">
- <svg viewBox="0 0 420 520" role="img" aria-label="Tour métallique de Trinity, structure en treillis">
- <defs><linearGradient id="steel" x1="0" x2="1"><stop stop-color="#65727d"/><stop offset=".45" stop-color="#d0c5ae"/><stop offset="1" stop-color="#596571"/></linearGradient><linearGradient id="deck" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#d9c39b"/><stop offset="1" stop-color="#59616a"/></linearGradient></defs>
- <g fill="none" stroke="url(#steel)" stroke-width="4" stroke-linejoin="round">
- <path d="M130 468 L177 78 L243 78 L290 468 M130 468 L290 468 M177 78 L243 78"/>
- <path d="M130 468 L243 78 M290 468 L177 78 M210 468 L210 78" opacity=".8"/>
- <path d="M135 425 L285 425 M140 380 L280 380 M145 335 L275 335 M150 290 L270 290 M155 245 L265 245 M160 200 L260 200 M165 155 L255 155 M170 110 L250 110"/>
- <path d="M135 425 L280 380 L145 335 L275 290 L155 245 L265 200 L165 155 L255 110 L177 78"/>
- <path d="M285 425 L140 380 L275 335 L150 290 L265 245 L160 200 L255 155 L170 110 L243 78"/>
- <path d="M177 78 L177 52 L243 52 L243 78 M169 52 L251 52 M174 45 L246 45"/>
- </g>
- <g fill="none" stroke="#d7c6a6" stroke-width="2" opacity=".8"><path d="M177 78 L110 490 M243 78 L310 490 M130 468 L70 500 M290 468 L350 500"/><path d="M170 52 L170 35 L250 35 L250 52"/></g>
- <g fill="url(#deck)" stroke="#d8c6a5" stroke-width="2"><path d="M160 90 L260 90 L270 78 L150 78 Z"/><path d="M177 52 L243 52 L252 45 L168 45 Z"/></g>
- <g fill="#e1c28a"><circle cx="210" cy="33" r="5"/><path d="M205 28 L215 28 L210 8 Z"/></g>
- <g fill="#0d1722" opacity=".55"><ellipse cx="210" cy="485" rx="120" ry="15"/></g>
- </svg></div><div class="tower-label"><span>TRINITY SITE · TOUR D'ESSAI</span><span>1945</span></div></div>
+ <svg viewBox="0 0 420 520" aria-hidden="true">
+<defs>
+ <linearGradient id="steelReal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#45515c"/><stop offset=".24" stop-color="#a9b0ad"/><stop offset=".52" stop-color="#e0d4bd"/><stop offset=".78" stop-color="#7b8587"/><stop offset="1" stop-color="#394650"/></linearGradient>
+ <linearGradient id="shedReal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9a9b91"/><stop offset="1" stop-color="#4c5558"/></linearGradient>
+</defs>
+<!-- Haubans et ancrages, visibles derrière la structure -->
+<g fill="none" stroke="#b7ad98" stroke-width="1.5" opacity=".62">
+ <path d="M170 112 L48 493 M250 112 L372 493 M183 105 L94 501 M237 105 L326 501"/>
+</g>
+<!-- Les quatre montants : deux plans donnent une vraie lecture en volume -->
+<g fill="none" stroke="url(#steelReal)" stroke-linejoin="round" stroke-linecap="square">
+ <path stroke-width="7" d="M119 464 L172 112 M301 464 L248 112"/>
+ <path stroke-width="5" d="M164 477 L190 112 M256 477 L230 112"/>
+ <!-- longerons horizontaux des faces avant et arrière -->
+ <path stroke-width="3.2" d="M126 420 L294 420 M133 374 L287 374 M140 328 L280 328 M147 282 L273 282 M154 236 L266 236 M161 190 L259 190 M168 144 L252 144"/>
+ <path stroke-width="2.4" opacity=".8" d="M168 420 L252 420 M172 374 L248 374 M176 328 L244 328 M180 282 L240 282 M184 236 L236 236 M188 190 L232 190 M192 144 L228 144"/>
+ <!-- croisillons en X sur les deux grandes faces -->
+ <path stroke-width="2.5" d="M126 420 L287 374 L140 328 L273 282 L154 236 L259 190 L168 144 L230 112"/>
+ <path stroke-width="2.5" d="M294 420 L133 374 L280 328 L147 282 L266 236 L161 190 L252 144 L190 112"/>
+ <!-- liaisons latérales qui rendent lisible la profondeur -->
+ <path stroke-width="2.2" d="M119 464 L164 477 L301 464 L256 477 M172 112 L190 112 L230 112 L248 112"/>
+ <path stroke-width="2" d="M119 464 L190 420 L164 374 L230 328 L140 282 L240 236 L154 190 L228 144 L172 112"/>
+ <path stroke-width="2" d="M301 464 L230 420 L256 374 L190 328 L280 282 L180 236 L266 190 L192 144 L248 112"/>
+</g>
+<!-- Plateforme supérieure et cabine métallique -->
+<g stroke="#d0c3aa" stroke-width="2" stroke-linejoin="round">
+ <path d="M158 119 L262 119 L278 105 L143 105 Z" fill="#6d7778"/>
+ <path d="M166 106 L254 106 L254 56 L166 56 Z" fill="url(#shedReal)"/>
+ <path d="M254 106 L276 93 L276 49 L254 56 Z" fill="#515b60"/>
+ <path d="M166 56 L254 56 L276 49 L188 49 Z" fill="#b0a58e"/>
+ <path d="M166 56 L188 49 L188 99 L166 106 Z" fill="#707b7b"/>
+ <path d="M174 63 L246 63 M174 71 L246 71 M174 79 L246 79 M174 87 L246 87" fill="none" stroke="#3c484e" stroke-width="1.3" opacity=".8"/>
+ <path d="M188 49 L188 99 M276 49 L276 93" fill="none" stroke="#c9b99b" stroke-width="1.5"/>
+ <!-- toiture et garde-corps -->
+ <path d="M159 56 L263 56 L282 44 L178 44 Z" fill="#9c9b8e"/>
+ <path d="M159 56 L263 56" fill="none" stroke="#e0d4bd" stroke-width="3"/>
+ <path d="M150 119 L270 119 M154 124 L266 124" fill="none" stroke="#c7b99f" stroke-width="2"/>
+</g>
+<!-- jambes et platines au sol -->
+<g fill="#4a5357" stroke="#c3b79f" stroke-width="1.5">
+ <path d="M111 464 L128 464 L124 481 L106 481 Z"/><path d="M155 477 L171 477 L174 492 L153 492 Z"/>
+ <path d="M292 464 L309 464 L314 481 L296 481 Z"/><path d="M249 477 L265 477 L267 492 L246 492 Z"/>
+</g>
+<g fill="#dfc99e"><circle cx="119" cy="464" r="3"/><circle cx="164" cy="477" r="3"/><circle cx="301" cy="464" r="3"/><circle cx="256" cy="477" r="3"/></g>
+</svg></div><div class="tower-label"><span>TRINITY SITE · TOUR D'ESSAI</span><span>1945</span></div></div>
  <div class="home-actions">
   <button class="home-action primary" id="homeStart"><span class="ico">▶</span><span><b>DÉMARRER LE TEST</b><small>Nouvelle mission historique</small></span></button>
   <button class="home-action" id="homeGarage"><span class="ico">⚙</span><span><b>GARAGE</b><small>Atelier et matériel</small></span></button>
@@ -285,7 +315,51 @@ body{display:block;min-height:100vh;background:#080e17;color:var(--ink);padding-
 <section class="extra-screen" id="placeScreen" hidden><div class="eyebrow">NOUVEAU-MEXIQUE</div><h2>Trinity Site</h2><p>Le site historique se trouve dans le désert de Jornada del Muerto, au Nouveau-Mexique. Cette section présentera son histoire, son environnement désertique et les vestiges du site.</p><button class="back-link" data-home>← RETOUR À L'ACCUEIL</button></section>
 <section class="extra-screen" id="settingsScreen" hidden><div class="eyebrow">CONFIGURATION</div><h2>Réglages</h2><div class="setting-row">Musique d'ambiance <input id="musicToggle" type="checkbox" checked></div><div class="setting-row">Volume musique <input id="musicVolume" type="range" min="0" max="100" value="35"></div><div class="setting-row">Luminosité <input id="brightness" type="range" min="65" max="125" value="100"></div><div class="setting-row">Effets sonores <input id="sfxToggle" type="checkbox" checked></div><button class="back-link" data-home>← RETOUR À L'ACCUEIL</button></section>
 <section class="setup-screen" id="setupScreen" hidden><div class="eyebrow">MISSION 01 · PRÉPARATION</div><h2 style="font:25px Georgia,serif;margin:8px 0 12px">Choisir le point d'observation</h2><p style="font-size:10px;color:#9eafc3;line-height:1.6;margin-bottom:12px">Sélectionne un emplacement de caméra pour découvrir la reconstitution sous un angle différent.</p><div class="setup-map"><div class="map-tower">✦<small style="display:block;font-size:7px">TOUR</small></div><button class="map-pin p1 active" data-cam="Nord">CAMÉRA NORD</button><button class="map-pin p2" data-cam="Est">CAMÉRA EST</button><button class="map-pin p3" data-cam="Sud">CAMÉRA SUD</button><button class="map-pin p4" data-cam="Ouest">CAMÉRA OUEST</button></div><p class="setup-note" id="cameraNote">Caméra Nord sélectionnée. Le choix modifie uniquement le cadrage de la scène.</p><button class="launch" id="beginSequence">DÉMARRER LA SÉQUENCE ↗</button><button class="back-link" id="setupBack">← RETOUR AU GARAGE</button></section>
-<div class="cinematic" id="cinematic"><div class="tower-stage"><div class="tower-sun"></div><div class="tower-model"><svg viewBox="0 0 420 520" aria-hidden="true"><defs><linearGradient id="steel2" x1="0" x2="1"><stop stop-color="#65727d"/><stop offset=".45" stop-color="#d0c5ae"/><stop offset="1" stop-color="#596571"/></linearGradient></defs><g fill="none" stroke="url(#steel2)" stroke-width="4" stroke-linejoin="round"><path d="M130 468 L177 78 L243 78 L290 468 M130 468 L290 468 M177 78 L243 78"/><path d="M130 468 L243 78 M290 468 L177 78 M210 468 L210 78"/><path d="M135 425 L285 425 M140 380 L280 380 M145 335 L275 335 M150 290 L270 290 M155 245 L265 245 M160 200 L260 200 M165 155 L255 155 M170 110 L250 110"/><path d="M135 425 L280 380 L145 335 L275 290 L155 245 L265 200 L165 155 L255 110 L177 78 M285 425 L140 380 L275 335 L150 290 L265 245 L160 200 L255 155 L170 110 L243 78 M177 78 L177 52 L243 52 L243 78 M169 52 L251 52 M174 45 L246 45"/></g><g fill="none" stroke="#d7c6a6" stroke-width="2"><path d="M177 78 L110 490 M243 78 L310 490 M130 468 L70 500 M290 468 L350 500"/></g><g fill="#e1c28a"><circle cx="210" cy="33" r="5"/><path d="M205 28 L215 28 L210 8 Z"/></g></svg></div><div class="tower-label"><span>TRINITY SITE</span><span>RECONSTITUTION 3D</span></div></div></div>
+<div class="cinematic" id="cinematic"><div class="tower-stage"><div class="tower-sun"></div><div class="tower-model"><svg viewBox="0 0 420 520" aria-hidden="true">
+<defs>
+ <linearGradient id="steelReal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#45515c"/><stop offset=".24" stop-color="#a9b0ad"/><stop offset=".52" stop-color="#e0d4bd"/><stop offset=".78" stop-color="#7b8587"/><stop offset="1" stop-color="#394650"/></linearGradient>
+ <linearGradient id="shedReal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9a9b91"/><stop offset="1" stop-color="#4c5558"/></linearGradient>
+</defs>
+<!-- Haubans et ancrages, visibles derrière la structure -->
+<g fill="none" stroke="#b7ad98" stroke-width="1.5" opacity=".62">
+ <path d="M170 112 L48 493 M250 112 L372 493 M183 105 L94 501 M237 105 L326 501"/>
+</g>
+<!-- Les quatre montants : deux plans donnent une vraie lecture en volume -->
+<g fill="none" stroke="url(#steelReal)" stroke-linejoin="round" stroke-linecap="square">
+ <path stroke-width="7" d="M119 464 L172 112 M301 464 L248 112"/>
+ <path stroke-width="5" d="M164 477 L190 112 M256 477 L230 112"/>
+ <!-- longerons horizontaux des faces avant et arrière -->
+ <path stroke-width="3.2" d="M126 420 L294 420 M133 374 L287 374 M140 328 L280 328 M147 282 L273 282 M154 236 L266 236 M161 190 L259 190 M168 144 L252 144"/>
+ <path stroke-width="2.4" opacity=".8" d="M168 420 L252 420 M172 374 L248 374 M176 328 L244 328 M180 282 L240 282 M184 236 L236 236 M188 190 L232 190 M192 144 L228 144"/>
+ <!-- croisillons en X sur les deux grandes faces -->
+ <path stroke-width="2.5" d="M126 420 L287 374 L140 328 L273 282 L154 236 L259 190 L168 144 L230 112"/>
+ <path stroke-width="2.5" d="M294 420 L133 374 L280 328 L147 282 L266 236 L161 190 L252 144 L190 112"/>
+ <!-- liaisons latérales qui rendent lisible la profondeur -->
+ <path stroke-width="2.2" d="M119 464 L164 477 L301 464 L256 477 M172 112 L190 112 L230 112 L248 112"/>
+ <path stroke-width="2" d="M119 464 L190 420 L164 374 L230 328 L140 282 L240 236 L154 190 L228 144 L172 112"/>
+ <path stroke-width="2" d="M301 464 L230 420 L256 374 L190 328 L280 282 L180 236 L266 190 L192 144 L248 112"/>
+</g>
+<!-- Plateforme supérieure et cabine métallique -->
+<g stroke="#d0c3aa" stroke-width="2" stroke-linejoin="round">
+ <path d="M158 119 L262 119 L278 105 L143 105 Z" fill="#6d7778"/>
+ <path d="M166 106 L254 106 L254 56 L166 56 Z" fill="url(#shedReal)"/>
+ <path d="M254 106 L276 93 L276 49 L254 56 Z" fill="#515b60"/>
+ <path d="M166 56 L254 56 L276 49 L188 49 Z" fill="#b0a58e"/>
+ <path d="M166 56 L188 49 L188 99 L166 106 Z" fill="#707b7b"/>
+ <path d="M174 63 L246 63 M174 71 L246 71 M174 79 L246 79 M174 87 L246 87" fill="none" stroke="#3c484e" stroke-width="1.3" opacity=".8"/>
+ <path d="M188 49 L188 99 M276 49 L276 93" fill="none" stroke="#c9b99b" stroke-width="1.5"/>
+ <!-- toiture et garde-corps -->
+ <path d="M159 56 L263 56 L282 44 L178 44 Z" fill="#9c9b8e"/>
+ <path d="M159 56 L263 56" fill="none" stroke="#e0d4bd" stroke-width="3"/>
+ <path d="M150 119 L270 119 M154 124 L266 124" fill="none" stroke="#c7b99f" stroke-width="2"/>
+</g>
+<!-- jambes et platines au sol -->
+<g fill="#4a5357" stroke="#c3b79f" stroke-width="1.5">
+ <path d="M111 464 L128 464 L124 481 L106 481 Z"/><path d="M155 477 L171 477 L174 492 L153 492 Z"/>
+ <path d="M292 464 L309 464 L314 481 L296 481 Z"/><path d="M249 477 L265 477 L267 492 L246 492 Z"/>
+</g>
+<g fill="#dfc99e"><circle cx="119" cy="464" r="3"/><circle cx="164" cy="477" r="3"/><circle cx="301" cy="464" r="3"/><circle cx="256" cy="477" r="3"/></g>
+</svg></div><div class="tower-label"><span>TRINITY SITE</span><span>RECONSTITUTION 3D</span></div></div></div>
 <script>
 (()=>{const $=id=>document.getElementById(id),home=$('homeScreen'),garage=$('intro'),setup=$('setupScreen'),people=$('peopleScreen'),place=$('placeScreen'),settings=$('settingsScreen'),cinema=$('cinematic'),shell=$('gameShell');let audio=null,playingMusic=false,cam='Nord';
 function show(which){[home,garage,setup,people,place,settings,$('playScreen')].forEach(x=>{x.hidden=x!==which});shell.classList.toggle('playing',which===$('playScreen'));$('navGarage').classList.toggle('active',which===garage);$('navMission').classList.toggle('active',which===$('playScreen'));if(which===garage)garage.scrollIntoView({block:'start'});}
