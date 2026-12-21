@@ -317,15 +317,15 @@ body{display:block;min-height:100vh;background:#080e17;color:var(--ink);padding-
 <section class="setup-screen" id="setupScreen" hidden><div class="eyebrow">MISSION 01 · PRÉPARATION</div><h2 style="font:25px Georgia,serif;margin:8px 0 12px">Choisir le point d'observation</h2><p style="font-size:10px;color:#9eafc3;line-height:1.6;margin-bottom:12px">Sélectionne un emplacement de caméra pour découvrir la reconstitution sous un angle différent.</p><div class="setup-map"><div class="map-tower">✦<small style="display:block;font-size:7px">TOUR</small></div><button class="map-pin p1 active" data-cam="Nord">CAMÉRA NORD</button><button class="map-pin p2" data-cam="Est">CAMÉRA EST</button><button class="map-pin p3" data-cam="Sud">CAMÉRA SUD</button><button class="map-pin p4" data-cam="Ouest">CAMÉRA OUEST</button></div><p class="setup-note" id="cameraNote">Caméra Nord sélectionnée. Le choix modifie uniquement le cadrage de la scène.</p><button class="launch" id="beginSequence">DÉMARRER LA SÉQUENCE ↗</button><button class="back-link" id="setupBack">← RETOUR AU GARAGE</button></section>
 <div class="cinematic" id="cinematic"><div class="tower-stage"><div class="tower-sun"></div><div class="tower-model"><svg viewBox="0 0 420 520" aria-hidden="true">
 <defs>
- <linearGradient id="steelReal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#45515c"/><stop offset=".24" stop-color="#a9b0ad"/><stop offset=".52" stop-color="#e0d4bd"/><stop offset=".78" stop-color="#7b8587"/><stop offset="1" stop-color="#394650"/></linearGradient>
- <linearGradient id="shedReal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9a9b91"/><stop offset="1" stop-color="#4c5558"/></linearGradient>
+ <linearGradient id="steelRealCinema" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#45515c"/><stop offset=".24" stop-color="#a9b0ad"/><stop offset=".52" stop-color="#e0d4bd"/><stop offset=".78" stop-color="#7b8587"/><stop offset="1" stop-color="#394650"/></linearGradient>
+ <linearGradient id="shedRealCinema" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9a9b91"/><stop offset="1" stop-color="#4c5558"/></linearGradient>
 </defs>
 <!-- Haubans et ancrages, visibles derrière la structure -->
 <g fill="none" stroke="#b7ad98" stroke-width="1.5" opacity=".62">
  <path d="M170 112 L48 493 M250 112 L372 493 M183 105 L94 501 M237 105 L326 501"/>
 </g>
 <!-- Les quatre montants : deux plans donnent une vraie lecture en volume -->
-<g fill="none" stroke="url(#steelReal)" stroke-linejoin="round" stroke-linecap="square">
+<g fill="none" stroke="url(#steelRealCinema)" stroke-linejoin="round" stroke-linecap="square">
  <path stroke-width="7" d="M119 464 L172 112 M301 464 L248 112"/>
  <path stroke-width="5" d="M164 477 L190 112 M256 477 L230 112"/>
  <!-- longerons horizontaux des faces avant et arrière -->
@@ -342,7 +342,7 @@ body{display:block;min-height:100vh;background:#080e17;color:var(--ink);padding-
 <!-- Plateforme supérieure et cabine métallique -->
 <g stroke="#d0c3aa" stroke-width="2" stroke-linejoin="round">
  <path d="M158 119 L262 119 L278 105 L143 105 Z" fill="#6d7778"/>
- <path d="M166 106 L254 106 L254 56 L166 56 Z" fill="url(#shedReal)"/>
+ <path d="M166 106 L254 106 L254 56 L166 56 Z" fill="url(#shedRealCinema)"/>
  <path d="M254 106 L276 93 L276 49 L254 56 Z" fill="#515b60"/>
  <path d="M166 56 L254 56 L276 49 L188 49 Z" fill="#b0a58e"/>
  <path d="M166 56 L188 49 L188 99 L166 106 Z" fill="#707b7b"/>
